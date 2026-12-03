@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Clothet",
+    "slug": "clothet",
+    "version": "1.0.0",
+    "scheme": "clothet",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Clothet precisa acessar suas fotos para catalogar suas peças."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "O Clothet precisa salvar looks exportados na sua galeria.",
+          "savePhotosPermission": "O Clothet precisa salvar looks exportados na sua galeria."
+        }
+      ]
+    ],
+    "ios": {
+      "bundleIdentifier": "com.clothet.app",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.clothet.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO"
+      ]
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "abe11541-33c4-4083-b0e3-9bee541f893b"
+      }
+    }
+  }
+}
